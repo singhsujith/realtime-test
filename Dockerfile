@@ -6,4 +6,6 @@ RUN
 
 EXPOSE 8080 
 
+
+ENTRYPOINT 
 CMD [/app/jar/java]
