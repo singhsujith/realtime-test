@@ -9,3 +9,5 @@ EXPOSE 8080
 
 ENTRYPOINT 
 CMD [/app/jar/java]
+RUN
+cd /main/dockerfile
