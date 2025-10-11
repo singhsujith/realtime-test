@@ -6,7 +6,7 @@ RUN
 
 EXPOSE 8080 
 cd /main/java
-EXPOSE 8080 
+WORKDIR /app/jar
 ENTRYPOINT 
 CMD [/app/jar/java]
 RUN
