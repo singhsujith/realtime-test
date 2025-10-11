@@ -5,7 +5,7 @@ WORKDIR /app/jar
 RUN  
 
 EXPOSE 8080 
-
+cd /main/java
 
 ENTRYPOINT 
 CMD [/app/jar/java]
